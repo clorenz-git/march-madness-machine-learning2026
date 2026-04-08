@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local editor / tooling
+.DS_Store
+.codex
+
+# Project outputs
+data/processed/
+models/
+reports/
+
+# Raw datasets stay local and should not be pushed to the public repo.
+data/raw/
+

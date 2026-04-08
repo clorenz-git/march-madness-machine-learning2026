@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "march-madness-ml"
+version = "0.1.0"
+description = "Train NCAA tournament matchup models and optimize a bracket for pool-winning upside."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Conner" }
+]
+dependencies = [
+  "pandas==2.2.3",
+  "numpy==2.2.4",
+  "scikit-learn==1.6.1",
+  "lightgbm==4.3.0",
+  "jupyterlab==4.3.5",
+  "ipykernel==6.29.5",
+  "matplotlib==3.10.1",
+  "seaborn==0.13.2",
+]
+
+[project.scripts]
+march-madness-bracket = "run_bracket_pipeline:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
