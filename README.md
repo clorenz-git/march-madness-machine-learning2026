@@ -120,11 +120,4 @@ python3 src/benchmark_models.py
 - The optimizer evaluates candidate bracket styles by simulated pool win rate, not just average score.
 - Optional LightGBM support is included, with CPU fallback if GPU execution is unavailable.
 
-## Public repo checklist
-
-This repo is set up so you can safely publish the code, but a couple things are still personal decisions:
-
-- Choose a license before publishing if you want others to reuse the code.
-- Keep `data/raw/`, `data/processed/`, `models/`, and `reports/` out of the public repo.
-- If you want a cleaner first commit, initialize a new Git repo and commit only the source, notebooks, scripts, README, packaging files, and dependency files.
 
